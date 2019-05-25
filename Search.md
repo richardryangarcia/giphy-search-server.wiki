@@ -1,7 +1,7 @@
 Search Giphy API by keyword
 
 # Route 
-`/api/v1/search`
+GET `/api/v1/search`
 
 # Parameters
 `q` - Keyword you want to search gifs by

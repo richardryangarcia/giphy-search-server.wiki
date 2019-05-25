@@ -1,7 +1,7 @@
 Endpoint to confirm working server
 
 # Route
-`/api/v1/`
+GET `/api/v1/`
 
 # Parameters
 `none`

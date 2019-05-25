@@ -4,7 +4,7 @@ Development Host <br/>
 http://localhost:3001/api/v1/
 
 Routes <br/>
-`/`<br/>
+`/` - https://github.com/rgarcia1129/giphy-search-server/wiki/Root<br/>
 `search` <br/>
 `search-by-ids` <br/>
 `register` <br/>

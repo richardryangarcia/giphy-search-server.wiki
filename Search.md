@@ -1,7 +1,7 @@
 Search Giphy API by keyword
 
 # Route 
-`/api/v1/search
+`/api/v1/search`
 
 # Parameters
 `key` - Your Giphy API key <br/>
